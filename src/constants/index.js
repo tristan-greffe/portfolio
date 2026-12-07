@@ -306,27 +306,29 @@ export const projects = [
   {
     name: 'Kalisio Knowledge',
     shortDescription: {
-      fr: 'AI developer assistant pour l\'écosystème Kalisio : pipeline RAG, Git Intelligence et graphe de dépendances exposés via MCP aux agents de code IA.',
-      en: 'AI developer assistant for the Kalisio ecosystem: RAG pipeline, Git Intelligence and dependency graph exposed via MCP to AI coding agents.'
+      fr: 'RAG (Retrieval-Augmented Generation) spécialisé pour l\'écosystème Kalisio',
+      en: 'RAG (Retrieval-Augmented Generation) engine specialised for the Kalisio ecosystem'
     },
     description: {
-      fr: 'Knowledge est un assistant IA dédié aux développeurs de l\'écosystème Kalisio. Il indexe l\'ensemble du code source open-source Kalisio dans une base vectorielle, et expose le résultat via un serveur MCP accessible à tout agent de coding IA.\n\nL\'objectif est de fournir à chaque développeur Kalisio, un assistant qui comprend la codebase de façon sémantique, structurelle et historique, tout en réduisant au maximum la consommation de tokens.',
-      en: 'Knowledge is an AI assistant dedicated to developers in the Kalisio ecosystem. It indexes the entire Kalisio open-source codebase in a vector database, and exposes the result via an MCP server accessible to any AI coding agent.\n\nThe goal is to provide every Kalisio developer with an assistant that understands the codebase semantically, structurally and historically, while minimizing token consumption.'
+      fr: 'Knowledge est un RAG spécialisé pour l\'écosystème Kalisio. \n\nUn job d\'ingestion clone les dépôts Kalisio et découpe chaque fichier en fonction de son format (Markdown, JavaScript, Vue, JSON, YAML, Shell, etc.). Les fragments obtenus sont ensuite vectorisés à l’aide d’un modèle d’embedding multilingue, puis indexés dans Qdrant.\n\nUne API assure l\'orchestration entre l’utilisateur, la base vectorielle et le LLM. Lorsqu’un utilisateur pose une question, l’API interroge la base vectorielle pour retrouver les passages les plus pertinents. Elle transmet ensuite ces éléments de contexte au LLM, qui s’appuie sur ces informations pour formuler une réponse précise et contextualisée.',
+      en: 'Knowledge is a RAG specialised in the Kalisio ecosystem.\n\nAn ingestion job clones the Kalisio repositories and splits each file according to its format (Markdown, JavaScript, Vue, JSON, YAML, Shell, etc.). The resulting chunks are then embedded with a multilingual embedding model and indexed in Qdrant.\n\nAn API orchestrates the user, the vector database and the LLM. When a user asks a question, the API queries the vector database to retrieve the most relevant passages. It then passes this context to the LLM, which relies on it to produce an accurate, contextualised answer.'
     },
     technologies: [
       { name: 'Python', url: 'https://www.python.org/' },
       { name: 'FastAPI', url: 'https://fastapi.tiangolo.com/' },
-      { name: 'MCP', url: 'https://modelcontextprotocol.io/' },
       { name: 'Qdrant', url: 'https://qdrant.tech/' },
-      { name: 'Kubernetes', url: 'https://kubernetes.io/' }
+      { name: 'Qwen3-Embedding', url: 'https://huggingface.co/Qwen/Qwen3-Embedding-0.6B' },
+      { name: 'Kubernetes', url: 'https://kubernetes.io/' },
+      { name: 'Helm', url: 'https://helm.sh/' }
     ],
     links: [
-      { label: 'GitHub - kalisio/knowledge', url: 'https://github.com/kalisio/knowledge' }
+      { label: 'GitHub - kalisio/knowledge', url: 'https://github.com/kalisio/knowledge' },
+      { label: 'Documentation', url: 'https://kalisio.github.io/knowledge' }
     ],
     tasks: [
-      { fr: 'Spécifications & conception de l\'architecture du système', en: 'System architecture specifications & design' },
-      { fr: 'R&D autour des agents de code IA', en: 'R&D on AI coding agents' },
-      { fr: 'Encadrement technique', en: 'Technical leadership' }
+      { fr: 'Encadrement technique de la R&D', en: 'Technical supervision of the R&D' },
+      { fr: 'Spécifications & conception de l\'architecture', en: 'System architecture specifications & design' },
+      { fr: 'Déploiement & CI', en: 'Deployment & CI' }
     ],
     image: kalisioKnowledge
   }
