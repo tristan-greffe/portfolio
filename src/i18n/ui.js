@@ -90,8 +90,8 @@ export const ui = {
     'project.notFound': 'Projet introuvable.',
     'project.viewCta': 'Voir le projet',
     'project.links': 'Liens',
-    'project.technologies': 'Technologies principales',
-    'project.tasks': 'Tâches réalisées personnellement',
+    'project.technologies': 'Technologies',
+    'project.tasks': 'Contributions',
 
     // Contact form
     'contact.info.text': 'Je suis disponible pour des opportunités freelance, des collaborations ou simplement pour échanger autour d\'un projet.',
@@ -195,8 +195,8 @@ export const ui = {
     'project.notFound': 'Project not found.',
     'project.viewCta': 'View project',
     'project.links': 'Links',
-    'project.technologies': 'Main technologies',
-    'project.tasks': 'Personally accomplished tasks',
+    'project.technologies': 'Technologies',
+    'project.tasks': 'Contributions',
 
     // Contact form
     'contact.info.text': 'I\'m available for freelance opportunities, collaborations, or simply to chat about a project.',
