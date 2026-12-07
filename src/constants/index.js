@@ -328,7 +328,7 @@ export const projects = [
     tasks: [
       { fr: 'Encadrement technique de la R&D', en: 'Technical supervision of the R&D' },
       { fr: 'Spécifications & conception de l\'architecture', en: 'System architecture specifications & design' },
-      { fr: 'Déploiement & CI', en: 'Deployment & CI' }
+      { fr: 'Déploiement cloud (OVH, Kubernetes)', en: 'Cloud deployment (OVH, Kubernetes)' }
     ],
     image: kalisioKnowledge
   }
