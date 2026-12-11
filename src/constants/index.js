@@ -49,10 +49,6 @@ export const experiences = [
         projectId: 0
       },
       {
-        fr: 'Migration de l\'analyse qualité continue Code Climate → SonarQube : amélioration de la maintenabilité et intégration CI/CD.',
-        en: 'Migration of continuous quality analysis Code Climate → SonarQube: improved maintainability and CI/CD integration.'
-      },
-      {
         fr: 'Participation active aux produits internes Kalisio : R&D, contribution au développement, gestion de produit et réflexion sur les orientations techniques.',
         en: 'Active contribution to Kalisio internal products: R&D, development contribution, product management and technical direction.'
       },
