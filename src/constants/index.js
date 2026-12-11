@@ -428,6 +428,20 @@ export const storyBlocks = [
     reversed: false,
   },
   {
+    label: { fr: 'GÉOSPATIAL', en: 'GEOSPATIAL' },
+    title: { fr: 'De la donnée brute à la', en: 'From raw data to' },
+    highlight: { fr: 'carte interactive', en: 'interactive maps' },
+    description: {
+      fr: 'Mise en place de chaînes complètes de diffusion de données géospatiales : stockage dans des formats adaptés (GeoJSON, GeoPackage, GeoParquet, MBTiles, PMTiles), publication via des serveurs de tuiles et cartographiques (Martin, TileServer, MapServer, MapCache), puis visualisation dans des applications web avec MapLibre.',
+      en: 'Setting up complete geospatial data delivery pipelines: storage in suitable formats (GeoJSON, GeoPackage, GeoParquet, MBTiles, PMTiles), publishing through tile and map servers (Martin, TileServer, MapServer, MapCache), then visualisation in web applications with MapLibre.'
+    },
+    linkTo: '/portfolio',
+    linkText: { fr: 'Voir mes projets', en: 'View my projects' },
+    Icon: FiMap,
+    visualType: 'geoStack',
+    reversed: true,
+  },
+  {
     label: { fr: 'FORMATION & EXPÉRIENCE', en: 'LEARNING & EXPERIENCE' },
     title: { fr: 'Former et', en: 'Learning and' },
     highlight: { fr: 'innover en permanence', en: 'innovating continuously' },
@@ -439,6 +453,6 @@ export const storyBlocks = [
     linkText: { fr: 'Mon parcours', en: 'My journey' },
     Icon: FiZap,
     visualType: 'stats',
-    reversed: true,
+    reversed: false,
   },
 ]
