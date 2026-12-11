@@ -78,7 +78,7 @@ export const ui = {
     'page.portfolio.badge': 'Sélection de projets',
     'page.portfolio.title': 'Réalisations',
     'page.portfolio.highlight': 'à fort impact',
-    'page.portfolio.desc': 'Une sélection de projets représentatifs de mon périmètre technique.',
+    'page.portfolio.desc': 'Une sélection de projets représentatifs de mon parcours.',
 
     'page.contact.badge': 'Travaillons ensemble',
     'page.contact.title': 'Prenons',
@@ -183,7 +183,7 @@ export const ui = {
     'page.portfolio.badge': 'Selected work',
     'page.portfolio.title': 'High-impact',
     'page.portfolio.highlight': 'projects',
-    'page.portfolio.desc': 'A selection of projects representative of my technical scope.',
+    'page.portfolio.desc': 'A selection of projects representative of my journey.',
 
     'page.contact.badge': 'Let\'s work together',
     'page.contact.title': 'Get in',
