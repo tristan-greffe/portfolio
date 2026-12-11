@@ -38,12 +38,12 @@ const TechStackVisual = () => (
 const StatsVisual = ({ locale }) => {
   const stats = locale === 'fr'
     ? [
-      { value: '5+', label: 'ans d\'expérience' },
+      { value: '7+', label: 'ans d\'expérience' },
       { value: '5+', label: 'projets déployés' },
       { value: '10+', label: 'technologies' }
     ]
     : [
-      { value: '5+', label: 'years of experience' },
+      { value: '7+', label: 'years of experience' },
       { value: '5+', label: 'projects shipped' },
       { value: '10+', label: 'technologies' }
     ]

@@ -163,7 +163,7 @@ export const competences = [
       {
         title: { fr: 'Bases de données', en: 'Databases' },
         description: { fr: 'MongoDB, PostgreSQL, Redis', en: 'MongoDB, PostgreSQL, Redis' },
-        level: 4
+        level: 3
       },
       {
         title: { fr: 'Architecture système', en: 'System Architecture' },
@@ -172,17 +172,17 @@ export const competences = [
       },
       {
         title: { fr: 'Données géospatiales', en: 'Geospatial Data' },
-        description: { fr: 'GIS, ETL géospatiaux', en: 'GIS, geospatial ETL' },
-        level: 2
+        description: { fr: 'GIS, MapLibre, ETL géospatiaux, serveurs de tuiles (Martin, MapServer), formats PMTiles, GeoParquet, Zarr', en: 'GIS, MapLibre, geospatial ETL, tile servers (Martin, MapServer), PMTiles, GeoParquet, Zarr formats' },
+        level: 3
       },
       {
         title: { fr: 'IA', en: 'AI' },
-        description: { fr: 'RAG, MCP, agents de code, Python, CNN', en: 'RAG, MCP, coding agents, Python, CNN' },
-        level: 2
+        description: { fr: 'RAG, MCP, agents de code, Python', en: 'RAG, MCP, coding agents, Python' },
+        level: 3
       },
       {
         title: { fr: 'Tests & qualité', en: 'Testing & Quality' },
-        description: { fr: 'Artillery (tests de charge), Puppeteer (E2E), SonarQube', en: 'Artillery (load testing), Puppeteer (E2E), SonarQube' },
+        description: { fr: 'Vitest, Mocha, Puppeteer (E2E), Artillery (tests de charge), SonarQube', en: 'Vitest, Mocha, Puppeteer (E2E), Artillery (load testing), SonarQube' },
         level: 4
       }
     ]
@@ -198,7 +198,7 @@ export const competences = [
       {
         title: { fr: 'Gestion de projet', en: 'Project Management' },
         description: { fr: 'Suivi technique, livraison continue, support client', en: 'Technical follow-up, continuous delivery, customer support' },
-        level: 1
+        level: 2
       },
       {
         title: { fr: 'Encadrement technique', en: 'Technical Leadership' },
