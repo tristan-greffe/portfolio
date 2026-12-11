@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.06db3c62.css",
-    "main.js": "/portfolio/static/js/main.ec51e1c2.js",
+    "main.css": "/portfolio/static/css/main.c6802700.css",
+    "main.js": "/portfolio/static/js/main.8f8eea25.js",
     "static/media/teleray.png": "/portfolio/static/media/teleray.865ad09e371ab634e127.png",
     "static/media/terraform.png": "/portfolio/static/media/terraform.18765d98ac4d6e1f8851.png",
     "static/media/k8s.png": "/portfolio/static/media/k8s.4404d544d1e4218abfc5.png",
@@ -13,14 +13,24 @@
     "static/media/pierre-paul-riquet.svg": "/portfolio/static/media/pierre-paul-riquet.4030559cea97bea22e3e324bd3e2ef0a.svg",
     "static/media/liora.jpg": "/portfolio/static/media/liora.c0c2e81e67b5573c3b12.jpg",
     "static/media/3w-academy.jpeg": "/portfolio/static/media/3w-academy.9d29554168f479fd850b.jpeg",
-    "static/media/kalisio-knowledge.svg": "/portfolio/static/media/kalisio-knowledge.b995dc607866e129171c1699f1d3cebb.svg",
+    "static/media/postgresql.svg": "/portfolio/static/media/postgresql.7bc394e86ea1f692d59a3d484ad156af.svg",
+    "static/media/kalisio-knowledge.svg": "/portfolio/static/media/kalisio-knowledge.343c4baf2594bfcf6ff26301b6197472.svg",
+    "static/media/fastapi.svg": "/portfolio/static/media/fastapi.4dbff8f1d0f1d25e084d4efce48ae0d6.svg",
+    "static/media/githubactions.svg": "/portfolio/static/media/githubactions.47684f7166ee70f9dbaa8c5bc91f62c7.svg",
     "static/media/world-wide-web.svg": "/portfolio/static/media/world-wide-web.3f00cabdab540de325ae0a9107f54efc.svg",
+    "static/media/redis.svg": "/portfolio/static/media/redis.69452b6ebd2cc5e71b2b3429094b3cdb.svg",
+    "static/media/quasar.svg": "/portfolio/static/media/quasar.e081a040dc3b7951b0f6d06ace124ca8.svg",
+    "static/media/gitlab.svg": "/portfolio/static/media/gitlab.5a1c3c29a62a60d48bf876a38ee27c7b.svg",
+    "static/media/vitest.svg": "/portfolio/static/media/vitest.f87d932b6998f5430a3bb5b29d05c061.svg",
     "index.html": "/portfolio/index.html",
-    "main.06db3c62.css.map": "/portfolio/static/css/main.06db3c62.css.map",
-    "main.ec51e1c2.js.map": "/portfolio/static/js/main.ec51e1c2.js.map"
+    "static/media/maplibre.svg": "/portfolio/static/media/maplibre.c52f9186ead33e4b28b90a88ec574aae.svg",
+    "static/media/sonarqube.svg": "/portfolio/static/media/sonarqube.d5f96fb6b9974e22ddc4da1a2e612856.svg",
+    "static/media/qdrant.svg": "/portfolio/static/media/qdrant.9337295826dc4529be61c14d6803c3ae.svg",
+    "main.c6802700.css.map": "/portfolio/static/css/main.c6802700.css.map",
+    "main.8f8eea25.js.map": "/portfolio/static/js/main.8f8eea25.js.map"
   },
   "entrypoints": [
-    "static/css/main.06db3c62.css",
-    "static/js/main.ec51e1c2.js"
+    "static/css/main.c6802700.css",
+    "static/js/main.8f8eea25.js"
   ]
 }
