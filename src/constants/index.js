@@ -169,7 +169,7 @@ export const competences = [
       },
       {
         title: { fr: 'Données géospatiales', en: 'Geospatial Data' },
-        description: { fr: 'GIS, MapLibre, ETL géospatiaux, serveurs de tuiles (Martin, MapServer), formats PMTiles, GeoParquet, Zarr', en: 'GIS, MapLibre, geospatial ETL, tile servers (Martin, MapServer), PMTiles, GeoParquet, Zarr formats' },
+        description: { fr: 'GIS, MapLibre, ETL géospatiaux, serveurs de tuiles', en: 'GIS, MapLibre, geospatial ETL, tile servers' },
         level: 3
       },
       {
@@ -440,11 +440,11 @@ export const storyBlocks = [
   },
   {
     label: { fr: 'GÉOSPATIAL', en: 'GEOSPATIAL' },
-    title: { fr: 'De la donnée brute à la', en: 'From raw data to' },
+    title: { fr: 'De la data à la', en: 'From data to' },
     highlight: { fr: 'carte interactive', en: 'interactive maps' },
     description: {
-      fr: 'Mise en place de chaînes complètes de diffusion de données géospatiales : stockage dans des formats adaptés (GeoJSON, GeoPackage, GeoParquet, MBTiles, PMTiles), publication via des serveurs de tuiles et cartographiques (Martin, TileServer, MapServer, MapCache), puis visualisation dans des applications web avec MapLibre.',
-      en: 'Setting up complete geospatial data delivery pipelines: storage in suitable formats (GeoJSON, GeoPackage, GeoParquet, MBTiles, PMTiles), publishing through tile and map servers (Martin, TileServer, MapServer, MapCache), then visualisation in web applications with MapLibre.'
+      fr: 'Je conçois des chaînes de diffusion de données géospatiales, du stockage jusqu\'à l\'affichage : choisir le bon format, publier les données via des serveurs de tuiles, puis les rendre lisibles dans des cartes web interactives.',
+      en: 'I design geospatial data delivery pipelines, from storage to display: choosing the right format, publishing the data through tile servers, then making it readable in interactive web maps.'
     },
     linkTo: '/portfolio',
     linkText: { fr: 'Voir mes projets', en: 'View my projects' },
