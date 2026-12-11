@@ -66,7 +66,7 @@ export const ui = {
     'page.experience.badge': 'Mon parcours professionnel',
     'page.experience.title': 'Expériences',
     'page.experience.highlight': '& Compétences',
-    'page.experience.desc': 'Développeur & ingénieur chez Kalisio depuis 2023 - alternance fullstack, alternance DevOps, puis CDI sur des projets géospatiaux.',
+    'page.experience.desc': 'Développeur & ingénieur chez Kalisio depuis 2023 - alternance fullstack, alternance DevOps, puis CDI.',
     'competences.title': 'Compétences',
 
     'page.education.badge': 'Ma formation',
@@ -171,7 +171,7 @@ export const ui = {
     'page.experience.badge': 'My professional path',
     'page.experience.title': 'Experience',
     'page.experience.highlight': '& missions',
-    'page.experience.desc': 'Developer & engineer at Kalisio since 2022 - fullstack apprenticeship, DevOps apprenticeship, then permanent role on high-impact geospatial projects.',
+    'page.experience.desc': 'Developer & engineer at Kalisio since 2022 - fullstack apprenticeship, DevOps apprenticeship, then permanent role.',
     'competences.title': 'Skills',
 
     'page.education.badge': 'My education',
