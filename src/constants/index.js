@@ -414,12 +414,12 @@ export const valueProps = [
 
 export const storyBlocks = [
   {
-    label: { fr: 'CLOUD & WEB MODERNE', en: 'MODERN CLOUD & WEB' },
-    title: { fr: 'Technologies web de', en: 'Next-generation' },
-    highlight: { fr: 'nouvelle génération', en: 'web technologies' },
+    label: { fr: 'WEB & DEVOPS', en: 'WEB & DEVOPS' },
+    title: { fr: 'Du code', en: 'From code' },
+    highlight: { fr: 'à la production', en: 'to production' },
     description: {
-      fr: 'Single-page applications avec Vue.js ou React, bases de données NoSQL comme MongoDB, infrastructures temps-réel reposant sur Docker et Kubernetes, et technologies back-end Node.js et Express.',
-      en: 'Single-page applications with Vue.js or React, high-performance NoSQL databases like MongoDB, real-time infrastructures on Docker and Kubernetes, and Node.js/Express back-end technologies.'
+      fr: 'Je développe des applications web et je les accompagne jusqu\'en production : conteneurisation, déploiement sur Kubernetes et automatisation CI/CD. Maîtriser à la fois le code et l\'infrastructure permet de livrer des applications fiables, faciles à déployer et à faire évoluer.',
+      en: 'I build web applications and take them all the way to production: containerisation, Kubernetes deployment and CI/CD automation. Mastering both the code and the infrastructure means delivering applications that are reliable, easy to deploy and easy to evolve.'
     },
     linkTo: '/portfolio',
     linkText: { fr: 'Voir mes projets', en: 'View my projects' },
