@@ -1,7 +1,7 @@
 import {
   FiUsers, FiSearch, FiZap, FiCheckSquare, FiRefreshCw, FiCode,
   FiShield, FiBarChart2, FiMessageSquare, FiCpu,
-  FiGlobe, FiLayout, FiServer, FiCloud, FiMonitor
+  FiGlobe, FiMap, FiCloud, FiMonitor
 } from 'react-icons/fi'
 import { kalisio, docker, git, javascript, k8s, helm, teleray,
   mongodb, nodejs, reactjs, redux, vuejs, feathersjs, artillery, terraform,
@@ -352,27 +352,27 @@ export const highlightCards = [
     },
   },
   {
-    Icon: FiLayout,
-    title: { fr: 'Frontend', en: 'Frontend' },
+    Icon: FiCpu,
+    title: { fr: 'IA', en: 'AI' },
     description: {
-      fr: 'Interfaces modernes & réactives, centrées sur la performance et l\'expérience utilisateur.',
-      en: 'Modern & responsive interfaces, focused on performance and user experience.'
+      fr: 'Agents IA dans mon quotidien de développeur et fonctionnalités IA intégrées à nos applications.',
+      en: 'AI agents in my day-to-day development and AI features built into our applications.'
     },
   },
   {
-    Icon: FiServer,
-    title: { fr: 'Backend', en: 'Backend' },
+    Icon: FiMap,
+    title: { fr: 'Géospatial', en: 'Geospatial' },
     description: {
-      fr: 'APIs RESTful et services temps-réel avec Node.js et Feathers.js, connectés à des bases de données NoSQL.',
-      en: 'RESTful APIs and real-time services with Node.js and Feathers.js, connected to NoSQL databases.'
+      fr: 'Cartes interactives, ETL géospatiaux, serveurs de tuiles.',
+      en: 'Interactive maps, geospatial ETL, tile servers.'
     },
   },
   {
     Icon: FiCloud,
     title: { fr: 'DevOps', en: 'DevOps' },
     description: {
-      fr: 'Pipelines CI/CD, containerisation Docker, orchestration Kubernetes et infrastructure cloud avec Terraform.',
-      en: 'CI/CD pipelines, Docker containerization, Kubernetes orchestration and cloud infrastructure with Terraform.'
+      fr: 'Pipelines CI/CD, containerisation Docker, orchestration Kubernetes et infrastructure cloud.',
+      en: 'CI/CD pipelines, Docker containerization, Kubernetes orchestration and cloud infrastructure.'
     },
   },
 ]
@@ -387,11 +387,11 @@ export const valueProps = [
     },
   },
   {
-    Icon: FiServer,
-    title: { fr: 'Architecture Backend', en: 'Backend Architecture' },
+    Icon: FiMap,
+    title: { fr: 'Géospatial', en: 'Geospatial' },
     description: {
-      fr: 'APIs RESTful & temps-réel. Données NoSQL, authentification, WebSocket.',
-      en: 'RESTful & real-time APIs. NoSQL data, authentication, WebSocket.'
+      fr: 'Cartes interactives, ETL géospatiaux, serveurs de tuiles.',
+      en: 'Interactive maps, geospatial ETL, tile servers.'
     },
   },
   {
