@@ -160,3 +160,116 @@
   font-weight: 500;
   color: var(--text-muted);
 }
+
+// Geospatial stack visual
+.story-visual--geo .story-visual__card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  padding: 1.25rem;
+  box-shadow: 0 8px 32px var(--shadow);
+  width: 100%;
+  max-width: 480px;
+
+  svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    font-family: inherit;
+  }
+}
+
+.geo-visual__label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-anchor: middle;
+  fill: var(--text-muted);
+}
+
+.geo-visual__chip {
+  fill: var(--bg-secondary);
+  stroke: var(--border);
+}
+
+.geo-visual__chip-text,
+.geo-visual__server-text,
+.geo-visual__app-text {
+  font-size: 11px;
+  font-weight: 600;
+  text-anchor: middle;
+  dominant-baseline: middle;
+}
+
+.geo-visual__chip-text {
+  fill: var(--text-secondary);
+}
+
+.geo-visual__server {
+  fill: var(--accent);
+}
+
+.geo-visual__server-text {
+  fill: #fff;
+}
+
+.geo-visual__arrow {
+  line {
+    stroke: var(--accent);
+    stroke-width: 2;
+    stroke-dasharray: 3 3;
+  }
+
+  polygon {
+    fill: var(--accent);
+  }
+}
+
+.geo-visual__browser {
+  fill: var(--bg-secondary);
+  stroke: var(--accent);
+  stroke-width: 1.5;
+}
+
+.geo-visual__browser-bar {
+  stroke: var(--accent);
+  stroke-opacity: 0.4;
+}
+
+.geo-visual__dot {
+  fill: var(--text-muted);
+  opacity: 0.5;
+}
+
+.geo-visual__map {
+  fill: var(--accent-muted);
+}
+
+.geo-visual__land {
+  fill: var(--accent);
+  opacity: 0.25;
+}
+
+.geo-visual__road {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.geo-visual__poi {
+  fill: var(--accent);
+}
+
+.geo-visual__pin {
+  fill: var(--accent);
+}
+
+.geo-visual__pin-hole {
+  fill: var(--bg-card);
+}
+
+.geo-visual__app-text {
+  fill: var(--accent);
+  font-weight: 700;
+}
