@@ -6,7 +6,8 @@ import {
 import { kalisio, docker, git, javascript, k8s, helm, teleray,
   mongodb, nodejs, reactjs, redux, vuejs, feathersjs, artillery, terraform,
   pierrePaulRiquet, theHackingProject, threeWAcademy, liora,
-  kalisioKnowledge, python } from '../assets'
+  kalisioKnowledge, python, quasar, maplibre, postgresql, redis, githubActions,
+  gitlab, fastapi, qdrant, sonarqube, vitest } from '../assets'
 
 export const navLinks = [
   { path: '/experience', key: 'nav.experience' },
@@ -251,18 +252,28 @@ export const technologies = [
   // { name: 'CSS 3', icon: css },
   { name: 'JavaScript', icon: javascript },
   { name: 'Vue JS', icon: vuejs },
+  { name: 'Quasar', icon: quasar },
   { name: 'React JS', icon: reactjs },
   { name: 'Redux Toolkit', icon: redux },
+  { name: 'MapLibre', icon: maplibre },
   { name: 'Feathers JS', icon: feathersjs },
   { name: 'Node JS', icon: nodejs },
   { name: 'Python', icon: python },
+  { name: 'FastAPI', icon: fastapi },
   { name: 'MongoDB', icon: mongodb },
+  { name: 'PostgreSQL', icon: postgresql },
+  { name: 'Redis', icon: redis },
+  { name: 'Qdrant', icon: qdrant },
   { name: 'Git', icon: git },
+  { name: 'GitHub Actions', icon: githubActions },
+  { name: 'GitLab CI/CD', icon: gitlab },
   { name: 'Docker', icon: docker },
   { name: 'Kubernetes', icon: k8s },
   { name: 'Helm', icon: helm },
+  { name: 'Terraform', icon: terraform },
+  { name: 'Vitest', icon: vitest },
   { name: 'Artillery.io', icon: artillery },
-  { name: 'Terraform', icon: terraform }
+  { name: 'SonarQube', icon: sonarqube }
 ]
 
 export const projects = [
